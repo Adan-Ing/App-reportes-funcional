@@ -3,15 +3,15 @@ import * as Location from 'expo-location';
 import { useRouter } from 'expo-router';
 import React, { useState } from 'react';
 import {
-    ActivityIndicator,
-    Alert,
-    Image,
-    ScrollView,
-    StyleSheet,
-    Text,
-    TextInput,
-    TouchableOpacity,
-    View
+  ActivityIndicator,
+  Alert,
+  Image,
+  ScrollView,
+  StyleSheet,
+  Text,
+  TextInput,
+  TouchableOpacity,
+  View
 } from 'react-native';
 
 interface LocationData {
@@ -208,7 +208,7 @@ export default function AddReport() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#ffffff',
+    backgroundColor: '#ffffffff',
   },
   contentContainer: {
     padding: 20,
@@ -240,12 +240,12 @@ const styles = StyleSheet.create({
     borderWidth: 1,
   },
   locationButton: {
-    backgroundColor: '#007AFF',
-    borderColor: '#0056CC',
+    backgroundColor: '#93c734ff',
+    borderColor: '#669b2aff',
   },
   cameraButton: {
-    backgroundColor: '#34C759',
-    borderColor: '#2A9B46',
+    backgroundColor: '#93c734ff',
+    borderColor: '#669b2aff',
   },
   buttonText: {
     color: '#ffffff',
@@ -276,17 +276,17 @@ const styles = StyleSheet.create({
     color: '#666666',
   },
   submitButton: {
-    backgroundColor: '#FF9500',
+    backgroundColor: '#0044ffff',
     padding: 18,
     borderRadius: 10,
     alignItems: 'center',
     marginTop: 10,
     borderWidth: 1,
-    borderColor: '#CC7700',
+    borderColor: '#0044ffff',
   },
   submitButtonDisabled: {
-    backgroundColor: '#cccccc',
-    borderColor: '#999999',
+    backgroundColor: '#5b6770ff',
+    borderColor: '#3c3f41ff',
   },
   submitButtonText: {
     color: '#ffffff',

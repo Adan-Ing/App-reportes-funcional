@@ -79,7 +79,7 @@ export default function Home() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#fff',
+    backgroundColor: '#023e46ff',
   },
   header: {
     flexDirection: 'row',
